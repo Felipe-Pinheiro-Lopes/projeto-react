@@ -1,4 +1,12 @@
-# Getting Started with Create React App
+# 🐸 Sapo na Estrada
+
+Projeto React com um jogo do sapinho atravessando a rua (estilo Frogger). Use as setas do teclado para atravessar as faixas de trânsito sem ser atropelado.
+
+## Deploy
+
+🔗 [https://projeto-react-felipe-pl.vercel.app/](https://projeto-react-felipe-pl.vercel.app/)
+
+---
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
